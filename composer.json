@@ -1,0 +1,17 @@
+{
+    "name": "yasser-elgammal/decorator-example",
+    "description": "An implementation of decorator design pattern",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "YasserElgammal\\DecoratorExample\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Yasser Elgammal",
+            "email": "yasser.elgammal@ymail.com"
+        }
+    ],
+    "minimum-stability": "dev"
+}
